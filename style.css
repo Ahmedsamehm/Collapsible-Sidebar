@@ -1,0 +1,131 @@
+* {
+  font-family: "SF Pro Display", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #181818;
+  color: #fff;
+}
+
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background: #0e0e0e;
+  border-radius: 0 8px 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 16px;
+  transition: width 0.3s ease;
+  overflow: hidden;
+  color: #6c6c6c;
+}
+
+#logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+#map {
+  background: #131316;
+  border-radius: 7px;
+  color: #6c6c6c;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#title {
+  font-size: 8px;
+  width: fit-content;
+  text-wrap: nowrap;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+#sub-title {
+  color: #6c6c6c;
+}
+
+#arrow {
+  background: #131316;
+  border: 1px solid #27272d;
+  color: #ffffff;
+  border-radius: 8px;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.2s ease;
+}
+
+#arrow:hover {
+  background-color: #27272d;
+}
+
+.sidebar ul {
+  list-style: none;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.sidebar li:hover {
+  background: #1a1a1a;
+}
+
+.sidebar li div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #6c6c6c;
+}
+
+.title {
+  color: #6c6c6c;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin: 12px 0 8px 0;
+  display: block;
+}
+
+/* closed state */
+#nav.close .sidebar {
+  width: 80px;
+}
+
+#nav.close #title,
+#nav.close .title,
+#nav.close a,
+#nav.close span {
+  display: none;
+}
+
+#nav.close #arrow {
+  transform: rotate(180deg);
+}
